@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'publisher_node = test_ros.publisher_node:main'
+            'publisher_node = test_ros.publisher_node:main',
+            'subscriber_node = test_ros.subscriber_node:main'
         ],
     },
 )
