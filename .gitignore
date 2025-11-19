@@ -1,0 +1,17 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Compiled Python files
+*.pyc
+
+# CMake related files
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
