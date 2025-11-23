@@ -1,5 +1,5 @@
 import sys
-from PyQt5.QtWidgets import QApplication, QMainWindow, QLabel, QCheckBox, QPushButton, QVBoxLayout, QWidget
+from PyQt5.QtWidgets import QApplication, QMainWindow, QLabel, QCheckBox, QPushButton, QVBoxLayout, QHBoxLayout, QWidget
 
 class MainWindow(QMainWindow):
     def __init__(self):
@@ -20,7 +20,7 @@ class MainWindow(QMainWindow):
         self.button.clicked.connect(self.print_selection)
 
         # 레이아웃 설정
-        layout = QVBoxLayout() # 세로
+        layout = QHBoxLayout() # 가로
         layout.addWidget(question_label) # 질문 라벨 등록
         layout.addWidget(self.checkbox_yes)
         layout.addWidget(self.checkbox_no)
