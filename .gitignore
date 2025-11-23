@@ -15,3 +15,6 @@ cmake_install.cmake
 .idea/
 *.swp
 *~
+
+# virtual environment
+pyqt311/
